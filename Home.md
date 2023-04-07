@@ -13,3 +13,19 @@ Juan Pablo Mateus Pardo
 
 
 # **_PROCEDIMIENTO_**
+
+
+
+#**_PREGUNTAS DEL LABORATORIO_**
+
+
+
+# **_CONCLUSIÓN_**
+
+
+
+# **_DESAFIO_**
+
+
+
+# **_REFERENCIAS_**
