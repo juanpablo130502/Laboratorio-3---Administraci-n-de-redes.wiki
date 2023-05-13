@@ -22,6 +22,10 @@ Durante el laboratorio, se replicó la topología presentada por en la guía, la
 
 # **_PROCEDIMIENTO_**
 
+# **_DISEÑO ESTRUCTURADO _**
+
+Para la elaboración de este laboratorio tuvimos que responder a ciertas preguntas relacionadas con la red; cada una de estas preguntas nos ayudo a aclarar, entender e infirir ciertos aspectos importantes para la creación de este proyecto tales como: ¿Dónde se deben almacenar las IPs?¿Cuantos host necesita cada subnet y cuantos dispositivos pertenecen a cada una?, además tambien se necesitaba saber cuantas subnets se necesitan en la topología?.
+
 # **_PREGUNTAS DEL LABORATORIO_**
 
 
