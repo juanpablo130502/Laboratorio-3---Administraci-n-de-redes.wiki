@@ -15,15 +15,12 @@ Juan Pablo Mateus Pardo
 La siguiente wiki tiene el fin de mostrar el procedimiento en el laboratorio No 3 - Gestión de redes y seguridad, en el que se incluya: (1) Síntesis de la metodología seguida para el montaje, configuración y verificación del funcionamiento de la topología en Cisco Packet Tracer; (2) Resultados de configuración y verificación de funcionamiento de la topología; (3) Respuestas a las preguntas formuladas en la sección de procedimiento; (4) Puntos solicitados en la sección de Resultados y Análisis. (5) Retos presentados durante el desarrollo de la práctica; y (6) Conclusiones, recomendaciones y referencias.
 
 Para este laboratorio es necesario recordar los conceptos de redes LAN-WAN y routing IPv6 e IPv4, servicios de SLAAC, OSPF, EIGRP, para su funcionamiento correcto y adecuado.
- 
-# **_PROCEDIMIENTO_**
-
 
 ## **_TOPOLOGÍA_**
-Para la ejecución del tercer laboratorio de administración de redes fue necesario seguir la misma topología establecida por el profesor.
+Durante el laboratorio, se replicó la topología presentada por en la guía, la cual incluía dos intranets IPv6 con sus propias subredes, una zona desmilitarizada (DMZ) con dos servidores diseñados para alojar servicios de web, y una zona de amplia área de red (WAN) IPv4 a la que ambas intranets tenían acceso.
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/8d4c4462-ffd9-4826-9f77-22a96aceec61)
 
-
+# **_PROCEDIMIENTO_**
 
 # **_PREGUNTAS DEL LABORATORIO_**
 
