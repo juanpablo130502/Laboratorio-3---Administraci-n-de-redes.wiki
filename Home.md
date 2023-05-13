@@ -13,6 +13,7 @@ Juan Pablo Mateus Pardo
 # **_INTRODUCCIÓN_**
 
 La siguiente wiki tiene el fin de mostrar el procedimiento en el laboratorio No 3 - Gestión de redes y seguridad, en el que se incluya: (1) Síntesis de la metodología seguida para el montaje, configuración y verificación del funcionamiento de la topología en Cisco Packet Tracer; (2) Resultados de configuración y verificación de funcionamiento de la topología; (3) Respuestas a las preguntas formuladas en la sección de procedimiento; (4) Puntos solicitados en la sección de Resultados y Análisis. (5) Retos presentados durante el desarrollo de la práctica; y (6) Conclusiones, recomendaciones y referencias.
+
 Para este laboratorio es necesario recordar los conceptos de redes LAN-WAN y routing IPv6 e IPv4, servicios de SLAAC, OSPF, EIGRP, para su funcionamiento correcto y adecuado.
  
 # **_PROCEDIMIENTO_**
