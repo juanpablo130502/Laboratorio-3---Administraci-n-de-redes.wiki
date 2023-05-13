@@ -29,10 +29,6 @@ Para la elaboración de este laboratorio tuvimos que responder a ciertas pregunt
 (IMAGEN DE LA TABLA DE SUBNETEO EN IPV6)
 
 
-# **_PREGUNTAS DEL LABORATORIO_**
-
-
-
 # **_CONCLUSIÓN_**
 
 
