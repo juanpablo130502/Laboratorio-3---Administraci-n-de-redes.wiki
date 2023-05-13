@@ -13,6 +13,9 @@ Juan Pablo Mateus Pardo
 
 
 # **_PROCEDIMIENTO_**
+## **_TOPOLOGÍA_**
+Para la ejecución del segundo laboratorio de administración de redes fue necesario seguir la misma topología establecida por el profesor.
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/8d4c4462-ffd9-4826-9f77-22a96aceec61)
 
 
 
