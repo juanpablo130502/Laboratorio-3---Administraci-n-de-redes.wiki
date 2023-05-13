@@ -24,7 +24,7 @@ Durante el laboratorio, se replicó la topología presentada por en la guía, la
 El primer paso fue incorporar todos los componentes solicitados en la topología en Cisco Packet Tracer, incluyendo la adición de interfaces adicionales, como puertos, y conectar todas las interfaces, tal como se muestra en la imagen de la topología proporcionada.
 
 **MATERIALES:**
-* 4 Pc's
+* 8 Pc's
 * 1 Multilayer Switch 3650
 * 2 Servidores
 * 6 Switches 2960 
