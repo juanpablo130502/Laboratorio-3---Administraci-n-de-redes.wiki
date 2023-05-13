@@ -40,5 +40,7 @@ Para la elaboración de este laboratorio tuvimos que responder a ciertas pregunt
 # **_DESAFIO_**
 
 
+1. Durante la configuración de los servicios de red IPv6 stateless DHCPv6, SLAAC y ACL en la red empresarial, se encontró que es esencial para garantizar el correcto funcionamiento de las direcciones IP de cada red. Para resolver el problema de tener una gran cantidad de hosts, se optó por implementar stateful DHCPv6, lo que permitió llevar un seguimiento más eficiente de las direcciones asignadas. Sin embargo, durante la configuración, se presentaron problemas relacionados con las VLANs en la red, lo que dificultó en algunos casos la obtención de información precisa de la red, como la configuración del servidor DNS o la asignación de direcciones IP de una VLAN a otra.
+
 
 # **_REFERENCIAS_**
