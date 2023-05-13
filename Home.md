@@ -21,6 +21,14 @@ Durante el laboratorio, se replicó la topología presentada por en la guía, la
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/8d4c4462-ffd9-4826-9f77-22a96aceec61)
 
 # **_PROCEDIMIENTO_**
+El primer paso fue incorporar todos los componentes solicitados en la topología en Cisco Packet Tracer, incluyendo la adición de interfaces adicionales, como puertos, y conectar todas las interfaces, tal como se muestra en la imagen de la topología proporcionada.
+
+**MATERIALES:**
+* 4 Pc's
+* 1 Multilayer Switch 3650
+* 2 Servidores
+* 6 Switches 2960 
+* 6 Switches 2811
 
 # **_DISEÑO ESTRUCTURADO_**
 
