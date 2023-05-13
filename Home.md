@@ -50,6 +50,6 @@ Para la elaboración de este laboratorio tuvimos que responder a ciertas pregunt
 # **_REFERENCIAS_**
 
 * Cisco - Catalyst 3650 Switch IPv6 Configuration Guide - IPv6 First-Hop Security [Cisco Catalyst 3650 Series Switches] - Chapter 11: https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst3650/software/release/3se/ipv6/configuration_guide/b_ipv6_3se_3650_cg/b_ipv6_3se_3650_cg_chapter_0111.html
-*Cisco. "SNMP Support". Cisco IOS SNMP Configuration Guide, Release XE 16. Disponible en: https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/xe-16/snmp-xe-16-book/nm-snmp-cfg-snmp-support.html.
-*Cisco IOS SNMP Configuration Guide, Release XE 16 - Configuring SNMP Support [Cisco IOS XE 16]
+* Cisco. "SNMP Support". Cisco IOS SNMP Configuration Guide, Release XE 16. Disponible en: https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/xe-16/snmp-xe-16-book/nm-snmp-cfg-snmp-support.html.
+* Cisco IOS SNMP Configuration Guide, Release XE 16 - Configuring SNMP Support [Cisco IOS XE 16]
 (https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/xe-16/snmp-xe-16-book/nm-snmp-cfg-snmp-support.html)
