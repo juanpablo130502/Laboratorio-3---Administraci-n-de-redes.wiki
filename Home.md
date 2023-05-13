@@ -11,8 +11,11 @@ Juan Pablo Mateus Pardo
 # **_LINK VIDEO_**
 
 
-
+La siguiente wiki tiene el fin de mostrar el procedimiento en el laboratorio No 3 - Gestión de redes y seguridad, en el que se incluya: (1) Síntesis de la metodología seguida para el montaje, configuración y verificación del funcionamiento de la topología en Cisco Packet Tracer; (2) Resultados de configuración y verificación de funcionamiento de la topología; (3) Respuestas a las preguntas formuladas en la sección de procedimiento; (4) Puntos solicitados en la sección de Resultados y Análisis. (5) Reto
+ 
 # **_PROCEDIMIENTO_**
+
+
 ## **_TOPOLOGÍA_**
 Para la ejecución del tercer laboratorio de administración de redes fue necesario seguir la misma topología establecida por el profesor.
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/8d4c4462-ffd9-4826-9f77-22a96aceec61)
