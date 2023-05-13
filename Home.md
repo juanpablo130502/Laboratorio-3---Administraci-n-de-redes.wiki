@@ -53,3 +53,4 @@ Para la elaboración de este laboratorio tuvimos que responder a ciertas pregunt
 * Cisco. "SNMP Support". Cisco IOS SNMP Configuration Guide, Release XE 16. Disponible en: https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/xe-16/snmp-xe-16-book/nm-snmp-cfg-snmp-support.html.
 * Cisco IOS SNMP Configuration Guide, Release XE 16 - Configuring SNMP Support [Cisco IOS XE 16]
 (https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/xe-16/snmp-xe-16-book/nm-snmp-cfg-snmp-support.html)
+* Cisco IOS Security Configuration Guide, Release XE 16 - Configuring IPv6 over IPv4 GRE Tunnels for VPNs with IPSec https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_conn_vpnips/configuration/xe-16/sec-sec-for-vpns-w-ipsec-xe-16-book/sec-ipv6-ipv4-gre.html
