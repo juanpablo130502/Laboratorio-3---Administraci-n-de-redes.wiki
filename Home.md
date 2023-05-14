@@ -54,20 +54,21 @@ la OSPFv3 fue utilizada para la intranet BOG y EIGRPv6 para la intranet MAD, de 
 ### **_CONFIGURACIÓN DEL MLSW_**
 _1). CONFIGRACIÓN BÁSICA_
 
-  `` MLSW(config)#: hostname MLSW
-   MLSW(config)#: enable secret cisco
+   MLSW(config)#: hostname MLSW
+   
    MLSW(config)#: ipv6 unicast-routing
-   MLSW(config)#: ipv6 unicast-routing
+   
    MLSW(config)#: no ip domain-lookup
    MLSW(config)#: ipv6 unicast-routing
-   MLSW(config)#: vtp mode transparent
+   
    MLSW(config)#: line con 0
                   password cisco
                   login
+
    MLSW(config)#:line vty 0 15
                  password cisco
                  logging synchronous
-                 login``
+                 login
 
  (INSERTAR IMAGEN)
 
