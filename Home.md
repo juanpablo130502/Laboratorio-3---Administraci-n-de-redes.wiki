@@ -104,16 +104,24 @@ Este comando configura una nueva VLAN en el switch MLSW y la nombra "Tresury". E
 Esto es un comando de configuración en un switch Cisco que define una nueva VLAN con el número de identificación 100 y le asigna el nombre "Vice". El prefijo "MLSW(config)#" indica que se está trabajando en modo de configuración global en un switch que usa el protocolo MLS (Multi-Layer Switching).
 
 ### 3.  MLSW(config)#: interface Vlan1
-                  ipv6 address 2001:1200:B2:1::2/64
+                  ipv6 address 2001:1200:B3:1::2/64
 
-La línea de configuración "MLSW(config)#: interface Vlan1 ipv6 address 2001:1200:B2:1::2/64" establece la dirección IPv6 de la interfaz VLAN1 en un dispositivo de red. La dirección IPv6 asignada es "2001:1200:B2:1::2" con una máscara de subred de 64 bits. Esta configuración es necesaria para habilitar la comunicación IPv6 en la red.
-
-
-
-_3). CONFIGURACIÓN PUERTOS_
+La línea de configuración "MLSW(config)#: interface Vlan1 ipv6 address 2001:1200:B3:1::2/64" establece la dirección IPv6 de la interfaz VLAN1 en un dispositivo de red. La dirección IPv6 asignada es "2001:1200:B3:1::2" con una máscara de subred de 64 bits. Esta configuración es necesaria para habilitar la comunicación IPv6 en la red.
 
 
- (INSERTAR IMAGEN)
+## _CONFIGURACIÓN PUERTOS_
+### 1. MLSW(config)#: int range g1/0/1-5
+                  switchport mode trunk
+
+El comando "int range g1/0/1-5" se utiliza para seleccionar el rango de interfaces de la capa 2 que se desea configurar. En este caso, se seleccionan las interfaces desde la 1 a la 5 del puerto GigabitEthernet 1/0. Luego, el comando "switchport mode trunk" se utiliza para establecer el modo de la interfaz seleccionada como troncal, lo que permite que la interfaz pueda transportar múltiples VLAN a través de ella.
+
+### 2. MLSW(config)#: int range g1/6-12
+                  switchport access vlan 25
+                  switchport mode access
+                  switchport nonegotiate
+
+El comando "int range g1/6-12" configura una serie de interfaces de switch del puerto 6 al 12 del grupo 1. Luego, los comandos "switchport access vlan 25" y "switchport mode access" configuran el modo de acceso y la VLAN 25 para las interfaces. Finalmente, el comando "switchport nonegotiate" desactiva la negociación automática en las interfaces. En resumen, estos comandos configuran varias interfaces de switch en modo de acceso con una VLAN específica y desactivan la negociación automática.
+
 
 
 Dandonos como resultado la siguiente tabla de direccionamiento IP:
