@@ -131,8 +131,25 @@ Se activo el servicio DNS, agregando el dominio de la pagina con las iniciales d
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/ba904de5-e8d0-4c81-bb17-01bc5aa992b0)
 
 # 5. Redes Virtuales, Puertos de Conexión, Servidor de Configuración Dinámica de Hosts y Protocolo de Árbol de Extensión.
-### Router R1_BOG
+### 5.1 Router R1_BOG vlan:
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/4f420cec-b1e8-4505-a8d5-b35eea351632)
+Se identifican las VLANs y direcciones IP necesarias para la Red BOG.
+
+### 5.2 Router R2_ESP Vlan:
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/89a4cd95-0d39-4629-b54d-988af0b5664b)
+Se pueden observar las VLANs y direcciones IP necesarias para la red ESP
+### 5.3 STP Switches.
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/8abe6a7f-94de-4a95-b47a-1898020ad89d)
+Lo anterior se verifico en todos los switches.
+
+### 5.4 DHCP
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/a3ec390b-f33b-46b8-b276-1b76998adb64)
+Se puede observar la asignación adecuada de todos los componentes por parte del servidor DHCPv6.
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/def3a226-e409-4ef8-8904-bfb75c0c1f15)
+Configuración del servidor con IPv6.
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/901ae1d7-497a-41fc-a8e8-345fa568d9ab)
+Configuración del router con IPv6.
+
 
 
 
