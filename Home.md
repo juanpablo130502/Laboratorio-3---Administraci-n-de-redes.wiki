@@ -118,9 +118,6 @@ Dándonos como resultado la siguiente tabla de direccionamiento IP:
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/b7b49c81-0ff0-4b85-aa12-f006f6774cac)
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/bd543e11-1630-4fc3-8544-efaff13f0b5a)
 
-# Que es, IPv6: direccionamiento y Stateless DHCP?
-El direccionamiento IPv6 tiene un formato diferente al IPv4 y proporciona una cantidad significativa de direcciones disponibles. En lugar de DHCPv4, el enfoque principal en IPv6 es Stateless DHCPv6, que se utiliza para proporcionar opciones adicionales de configuración de red a los dispositivos de la red. Con Stateless DHCPv6, los dispositivos pueden obtener direcciones IPv6 sin la necesidad de asignación manual de direcciones. Sin embargo, Stateful DHCPv6 sigue siendo una opción para la asignación de direcciones IPv6 en una red empresarial con un gran número de hosts.
-
 # Configuración de los servidores Web y DNS: 
 ### Web:
 Se configuran y se dejan activados los servicios HTTP y HTTPS.
