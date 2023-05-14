@@ -122,6 +122,9 @@ El comando "int range g1/0/1-5" se utiliza para seleccionar el rango de interfac
 
 El comando "int range g1/6-12" configura una serie de interfaces de switch del puerto 6 al 12 del grupo 1. Luego, los comandos "switchport access vlan 25" y "switchport mode access" configuran el modo de acceso y la VLAN 25 para las interfaces. Finalmente, el comando "switchport nonegotiate" desactiva la negociación automática en las interfaces. En resumen, estos comandos configuran varias interfaces de switch en modo de acceso con una VLAN específica y desactivan la negociación automática.
 
+# IPv6: direccionamiento y Stateless DHCP
+El direccionamiento IPv6 tiene un formato diferente al IPv4 y proporciona una cantidad significativa de direcciones disponibles. En lugar de DHCPv4, el enfoque principal en IPv6 es Stateless DHCPv6, que se utiliza para proporcionar opciones adicionales de configuración de red a los dispositivos de la red. Con Stateless DHCPv6, los dispositivos pueden obtener direcciones IPv6 sin la necesidad de asignación manual de direcciones. Sin embargo, Stateful DHCPv6 sigue siendo una opción para la asignación de direcciones IPv6 en una red empresarial con un gran número de hosts.
+
 
 
 Dandonos como resultado la siguiente tabla de direccionamiento IP:
