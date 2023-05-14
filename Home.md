@@ -30,8 +30,7 @@ Para la elaboración de este laboratorio tuvimos que responder a ciertas pregunt
 
 
 
-Como podemos ver en las especificaciones de la topología para las dos intranets es necesario 3 subnets en IPv6 
-
+Como podemos ver en las especificaciones de la topología para las dos intranets es necesario 3 subnets en IPv6, cada una contiene 950 host; además  para el DMZ se necesitan 6 host ya que esta conformado por 1 interfaz del router R1_BOG, la interfaz del switch DMZ y los servidores WEB Y DNS.
 # **_PREGUNTAS DEL LABORATORIO_**
 
 
