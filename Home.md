@@ -127,7 +127,7 @@ Se procedió a subir la pagina web personalizada.
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/869c262e-6f51-425b-9b8e-b56c0d4e2539)
 ### 4.2 DNS:
 
-Se activo el servicio DNS, agregando el dominio de la pagina.
+Se activo el servicio DNS, agregando el dominio de la pagina con las iniciales de los integrantes del equipo.
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/ba904de5-e8d0-4c81-bb17-01bc5aa992b0)
 
 
