@@ -33,6 +33,7 @@ Fue imprescindible realizar la configuración básica de todos los componentes m
 
 # **_PROCEDIMIENTO_**
 
+Se realizo la configuración de todos los elementos anteriores
 # **_DISEÑO ESTRUCTURADO_**
 
 Para la elaboración de este laboratorio tuvimos que responder a ciertas preguntas relacionadas con la red; cada una de estas preguntas nos ayudo a aclarar, entender e infirir ciertos aspectos importantes para la creación de este proyecto tales como: ¿Dónde se deben almacenar las IPs?¿Cuantos host necesita cada subnet y cuantos dispositivos pertenecen a cada una?, además tambien se necesitaba saber cuantas subnets se necesitan en la topología?.
