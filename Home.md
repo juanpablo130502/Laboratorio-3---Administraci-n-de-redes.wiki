@@ -118,8 +118,13 @@ Dándonos como resultado la siguiente tabla de direccionamiento IP:
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/b7b49c81-0ff0-4b85-aa12-f006f6774cac)
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/bd543e11-1630-4fc3-8544-efaff13f0b5a)
 
-# IPv6: direccionamiento y Stateless DHCP
+# Que es, IPv6: direccionamiento y Stateless DHCP?
 El direccionamiento IPv6 tiene un formato diferente al IPv4 y proporciona una cantidad significativa de direcciones disponibles. En lugar de DHCPv4, el enfoque principal en IPv6 es Stateless DHCPv6, que se utiliza para proporcionar opciones adicionales de configuración de red a los dispositivos de la red. Con Stateless DHCPv6, los dispositivos pueden obtener direcciones IPv6 sin la necesidad de asignación manual de direcciones. Sin embargo, Stateful DHCPv6 sigue siendo una opción para la asignación de direcciones IPv6 en una red empresarial con un gran número de hosts.
+
+# Configuración de los servidores Web y DNS: 
+
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/d4ca8090-0f79-4898-998f-7567ff794b23)
+
 
 # **_DESAFIO_**
 Como retos podemos decir que la construcción de un red empresarial implementada en IPv6 e IPv4 fue uno de los retos más grandes, ya que la creación de 4 redes las cuales 3 utilizaban IPv6 y la red que intercomunicaba 2 de las redes IPv6 es IPv4. Implementar los metodos de Dual Stack y Tunneling fue otro de los retos más grandes haciendo que sea necesario investigar por autonomia para poder aclarar las preguntas generadas mientras se realizaba el proyecto y por ultimo el reto más grande fue afianzar nuestras habilidades y corregir nuestros errores encontrados en los laboratorios pasados, ya que nuestro desempeño anteriormente fue muy bajo.
