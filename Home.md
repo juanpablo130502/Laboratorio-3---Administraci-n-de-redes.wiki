@@ -91,30 +91,30 @@ Aquí se indica que se va a configurar la línea de consola 0 del dispositivo. "
 El comando "line vty 0 15" indica que se está configurando la línea de terminal virtual del 0 al 15. El comando "password cisco" establece la contraseña "cisco" para acceder a la línea de terminal virtual. El comando "logging synchronous" permite que los mensajes de registro no interrumpan la entrada de comandos. El comando "login" habilita el inicio de sesión para la línea de terminal virtual. 
 
 
-## _CONFIGURACIÓN VLANS_
-### 1.  MLSW(config)#: vlan 25
+## 3.2 _CONFIGURACIÓN VLANS_
+### 3.2.1.  MLSW(config)#: vlan 25
                      name Tresury
 
 Este comando configura una nueva VLAN en el switch MLSW y la nombra "Tresury". El número de la VLAN es 25.
 
-### 2.  MLSW(config)#: vlan 100
+### 3.2.2  MLSW(config)#: vlan 100
                   name Vice
 
 Esto es un comando de configuración en un switch Cisco que define una nueva VLAN con el número de identificación 100 y le asigna el nombre "Vice". El prefijo "MLSW(config)#" indica que se está trabajando en modo de configuración global en un switch que usa el protocolo MLS (Multi-Layer Switching).
 
-### 3.  MLSW(config)#: interface Vlan1
+### 3.2.3.  MLSW(config)#: interface Vlan1
                   ipv6 address 2001:1200:B3:1::2/64
 
 La línea de configuración "MLSW(config)#: interface Vlan1 ipv6 address 2001:1200:B3:1::2/64" establece la dirección IPv6 de la interfaz VLAN1 en un dispositivo de red. La dirección IPv6 asignada es "2001:1200:B3:1::2" con una máscara de subred de 64 bits. Esta configuración es necesaria para habilitar la comunicación IPv6 en la red.
 
 
-## _CONFIGURACIÓN PUERTOS_
-### 1. MLSW(config)#: int range g1/0/1-5
+## 3.3_CONFIGURACIÓN PUERTOS_
+### 3.3.1 MLSW(config)#: int range g1/0/1-5
                   switchport mode trunk
 
 El comando "int range g1/0/1-5" se utiliza para seleccionar el rango de interfaces de la capa 2 que se desea configurar. En este caso, se seleccionan las interfaces desde la 1 a la 5 del puerto GigabitEthernet 1/0. Luego, el comando "switchport mode trunk" se utiliza para establecer el modo de la interfaz seleccionada como troncal, lo que permite que la interfaz pueda transportar múltiples VLAN a través de ella.
 
-### 2. MLSW(config)#: int range g1/6-12
+### 3.3.2 MLSW(config)#: int range g1/6-12
                   switchport access vlan 25
                   switchport mode access
                   switchport nonegotiate
