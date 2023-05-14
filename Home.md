@@ -54,7 +54,17 @@ la OSPFv3 fue utilizada para la intranet BOG y EIGRPv6 para la intranet MAD, de 
 ### **_CONFIGURACIÓN DEL MLSW_**
 
 **1. MLSW(config)#: hostname MLSW:**
+
 Aquí se  indica que el dispositivo de red se encuentra en modo de configuración y esperando a recibir una entrada del usuario. "hostname MLSW" es el comando que se introduce en la consola para cambiar el nombre del host a "MLSW".
+
+**2.  MLSW(config)#: enable secret cisco**
+
+Se escribe el comando "enable secret" para establecer una contraseña secreta.
+
+
+**3. MLSW(config)#: ipv6 unicast-routing:**
+
+El comando "ipv6 unicast-routing" se utiliza en dispositivos de red para habilitar el enrutamiento IPv6 y permite que el dispositivo enrute paquetes IPv6 unicast en la red. 
    
 
 
