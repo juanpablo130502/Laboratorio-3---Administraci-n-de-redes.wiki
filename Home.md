@@ -118,14 +118,14 @@ Dándonos como resultado la siguiente tabla de direccionamiento IP:
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/b7b49c81-0ff0-4b85-aa12-f006f6774cac)
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/bd543e11-1630-4fc3-8544-efaff13f0b5a)
 
-# Configuración de los servidores Web y DNS: 
-### Web:
+# 4. Configuración de los servidores Web y DNS: 
+### 4.1 Web:
 Se configuran y se dejan activados los servicios HTTP y HTTPS.
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/d4ca8090-0f79-4898-998f-7567ff794b23)
 
 Se procedió a subir la pagina web personalizada.
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/869c262e-6f51-425b-9b8e-b56c0d4e2539)
-### DNS:
+### 4.2 DNS:
 
 Se activo el servicio DNS, agregando el dominio de la pagina.
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/ba904de5-e8d0-4c81-bb17-01bc5aa992b0)
