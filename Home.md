@@ -144,11 +144,21 @@ Lo anterior se verifico en todos los switches.
 
 ### 5.4 DHCP
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/a3ec390b-f33b-46b8-b276-1b76998adb64)
+
 Se puede observar la asignación adecuada de todos los componentes por parte del servidor DHCPv6.
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/def3a226-e409-4ef8-8904-bfb75c0c1f15)
+
 Configuración del servidor con IPv6.
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/901ae1d7-497a-41fc-a8e8-345fa568d9ab)
+
 Configuración del router con IPv6.
+
+### 5.5 Dual Stack y Tunneling
+### Tunneling ISP_BOG y ISP_ESP
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/149cc5b6-28d5-4ad1-a086-b0e060eee7bb)
+### Dual Stack 
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/c35da074-3b85-4697-bd9b-999eb2b877c5)
+
 
 
 
