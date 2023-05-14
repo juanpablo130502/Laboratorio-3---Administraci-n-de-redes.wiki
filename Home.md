@@ -33,7 +33,8 @@ Fue imprescindible realizar la configuración básica de todos los componentes m
 
 # **_PROCEDIMIENTO_**
 
-Se realizo la configuración de todos los elementos anteriores
+Se realizo la configuración de todos los elementos anteriores, con el conocimiento previo adquirido
+
 # **_DISEÑO ESTRUCTURADO_**
 
 Para la elaboración de este laboratorio tuvimos que responder a ciertas preguntas relacionadas con la red; cada una de estas preguntas nos ayudo a aclarar, entender e infirir ciertos aspectos importantes para la creación de este proyecto tales como: ¿Dónde se deben almacenar las IPs?¿Cuantos host necesita cada subnet y cuantos dispositivos pertenecen a cada una?, además tambien se necesitaba saber cuantas subnets se necesitan en la topología?.
@@ -53,6 +54,20 @@ la OSPFv3 fue utilizada para la intranet BOG y EIGRPv6 para la intranet MAD, de 
 ### **_CONFIGURACIÓN DEL MLSW_**
 _1). CONFIGRACIÓN BÁSICA_
 
+  `` MLSW(config)#: hostname MLSW
+   MLSW(config)#: enable secret cisco
+   MLSW(config)#: ipv6 unicast-routing
+   MLSW(config)#: ipv6 unicast-routing
+   MLSW(config)#: no ip domain-lookup
+   MLSW(config)#: ipv6 unicast-routing
+   MLSW(config)#: vtp mode transparent
+   MLSW(config)#: line con 0
+                  password cisco
+                  login
+   MLSW(config)#:line vty 0 15
+                 password cisco
+                 logging synchronous
+                 login``
 
  (INSERTAR IMAGEN)
 
