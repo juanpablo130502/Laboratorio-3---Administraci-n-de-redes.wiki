@@ -79,7 +79,9 @@ El comando "no ip domain-lookup" en la configuración de un dispositivo de red i
 "vtp mode transparent" establece el modo VTP del dispositivo en "transparente", lo que significa que no propaga información de VTP a través de sus puertos troncales y solo acepta configuraciones de VLAN localmente.
 
 ### **7. MLSW(config)#: line con 0
+
                         password cisco
+
                         login**
 
 Aquí se indica que se va a configurar la línea de consola 0 del dispositivo. "password cisco" establece la contraseña "cisco" para la línea de consola 0, lo que significa que será necesaria esta contraseña para acceder a la consola del dispositivo. "login" indica que se requerirá un nombre de usuario y una contraseña para acceder a la línea de consola.
