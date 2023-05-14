@@ -34,7 +34,7 @@ Fue imprescindible realizar la configuración básica de todos los componentes m
 
 Se realizo la configuración de todos los elementos anteriores, con el conocimiento previo adquirido, se replicó la topología presentada por en la guía, la cual incluía dos intranets IPv6 con sus propias subredes, una zona desmilitarizada (DMZ) con dos servidores diseñados para alojar servicios de web, y una zona de amplia área de red (WAN) IPv4 a la que ambas intranets tenían acceso.
 
-# **3. _DISEÑO ESTRUCTURADO_**
+# **3. DISEÑO ESTRUCTURADO**
 
 Para la elaboración de este laboratorio tuvimos que responder a ciertas preguntas relacionadas con la red; cada una de estas preguntas nos ayudo a aclarar, entender e infirir ciertos aspectos importantes para la creación de este proyecto tales como: ¿Dónde se deben almacenar las IPs?¿Cuantos host necesita cada subnet y cuantos dispositivos pertenecen a cada una?, además tambien se necesitaba saber cuantas subnets se necesitan en la topología?.
 
