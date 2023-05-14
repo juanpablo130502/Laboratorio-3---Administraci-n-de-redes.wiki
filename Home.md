@@ -80,14 +80,14 @@ El comando "no ip domain-lookup" en la configuración de un dispositivo de red i
 
 ### **7. MLSW(config)#: line con 0
                         password cisco
-                        login
+                        login**
 
 Aquí se indica que se va a configurar la línea de consola 0 del dispositivo. "password cisco" establece la contraseña "cisco" para la línea de consola 0, lo que significa que será necesaria esta contraseña para acceder a la consola del dispositivo. "login" indica que se requerirá un nombre de usuario y una contraseña para acceder a la línea de consola.
 
 ### **8.  MLSW(config)#:line vty 0 15
                         password cisco
                         logging synchronous
-                        login
+                        login**
 
 El comando "line vty 0 15" indica que se está configurando la línea de terminal virtual del 0 al 15. El comando "password cisco" establece la contraseña "cisco" para acceder a la línea de terminal virtual. El comando "logging synchronous" permite que los mensajes de registro no interrumpan la entrada de comandos. El comando "login" habilita el inicio de sesión para la línea de terminal virtual. 
 
