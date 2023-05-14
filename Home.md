@@ -43,6 +43,7 @@ Para las interfaces y para los servidores de los switches fue necesario asignarl
 En conclusión se logró exitosamente completar el laboratorio, alcanzando los objetivos de diseño estructurado, subneteo y selección de protocolos como InterVLAN, enrutamiento dinámico y redistribución de protocolos. También se fortalecieron conocimientos previos y se adquirieron nuevos conceptos en migración, redistribución y enrutamiento dinámico, y se resaltó la importancia de la documentación y la toma de decisiones en la resolución de problemas. Además, se hizo hincapié en la necesidad de implementar herramientas de seguridad como IPsec VPN y gestión de dispositivos para simplificar la administración de redes. Por último, se identificaron algunos errores generados por Packet Tracer y se reiteró la relevancia de la experiencia práctica en la formación de profesionales integrales en redes.
 
 # **_DESAFIO_**
+1. Mientras se configuraban los servicios de red IPv6 stateless DHCPv6, SLAAC y ACL en la red empresarial, se determinó que era crucial para asegurar el correcto funcionamiento de las direcciones IP en cada red. Para acomodar una gran cantidad de hosts (hasta 950), se optó por implementar stateful DHCPv6, lo que permitió un seguimiento más eficiente de las direcciones asignadas. Sin embargo, durante la configuración, surgieron problemas relacionados con las VLANs en la red, lo que obstaculizó la obtención de información precisa de la red, como la configuración del servidor DNS o la asignación de direcciones IP de una VLAN a otra.
 
 
 
