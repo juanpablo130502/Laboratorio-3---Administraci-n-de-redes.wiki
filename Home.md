@@ -26,7 +26,8 @@ Durante el laboratorio, se replicó la topología presentada por en la guía, la
 
 Para la elaboración de este laboratorio tuvimos que responder a ciertas preguntas relacionadas con la red; cada una de estas preguntas nos ayudo a aclarar, entender e infirir ciertos aspectos importantes para la creación de este proyecto tales como: ¿Dónde se deben almacenar las IPs?¿Cuantos host necesita cada subnet y cuantos dispositivos pertenecen a cada una?, además tambien se necesitaba saber cuantas subnets se necesitan en la topología?.
 
-(IMAGEN DE LA TABLA DE SUBNETEO EN IPV6)
+
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/29bfad28-f98e-4ca7-a411-1d61284dcbc0)
 
 
 
