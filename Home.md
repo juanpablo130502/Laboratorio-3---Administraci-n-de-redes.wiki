@@ -20,6 +20,16 @@ Para este laboratorio es necesario recordar los conceptos de redes LAN-WAN y rou
 Durante el laboratorio, se replicó la topología presentada por en la guía, la cual incluía dos intranets IPv6 con sus propias subredes, una zona desmilitarizada (DMZ) con dos servidores diseñados para alojar servicios de web, y una zona de amplia área de red (WAN) IPv4 a la que ambas intranets tenían acceso.
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/8d4c4462-ffd9-4826-9f77-22a96aceec61)
 
+## **_Configuración y verificación de la topología_**
+Para la realización de este laboratorio es necesario agregar todos los componentes solicitados en la guía del laboratorio 2 Cisco Packet Tracer. Dentro de la aplicación empleamos los siguientes componentes:
+
+8 PCs
+6 Routers (2811 - con tarjetas WIC-2T)
+6 Switches (2960)
+Multilayer switch (3650)
+3 Servidores
+Fue imprescindible realizar la configuración básica de todos los componentes mencionados anteriormente, teniendo como referente los conocimientos previos, pero para la configuración del multilayer switch fue necesario buscar información sobre este procedimiento.
+
 # **_PROCEDIMIENTO_**
 
 # **_DISEÑO ESTRUCTURADO_**
