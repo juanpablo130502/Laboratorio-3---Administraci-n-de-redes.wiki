@@ -130,6 +130,11 @@ Se procedió a subir la pagina web personalizada.
 Se activo el servicio DNS, agregando el dominio de la pagina con las iniciales de los integrantes del equipo.
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/ba904de5-e8d0-4c81-bb17-01bc5aa992b0)
 
+# 5. Redes Virtuales, Puertos de Conexión, Servidor de Configuración Dinámica de Hosts y Protocolo de Árbol de Extensión.
+### Router R1_BOG
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/4f420cec-b1e8-4505-a8d5-b35eea351632)
+
+
 
 
 
