@@ -137,18 +137,22 @@ Se identifican las VLANs y direcciones IP necesarias para la Red BOG.
 
 ### 5.2 Router R2_ESP Vlan:
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/89a4cd95-0d39-4629-b54d-988af0b5664b)
+
 Se pueden observar las VLANs y direcciones IP necesarias para la red ESP
 ### 5.3 STP Switches.
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/8abe6a7f-94de-4a95-b47a-1898020ad89d)
+
 Lo anterior se verifico en todos los switches.
 
 ### 5.4 DHCP
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/a3ec390b-f33b-46b8-b276-1b76998adb64)
 
 Se puede observar la asignación adecuada de todos los componentes por parte del servidor DHCPv6.
+
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/def3a226-e409-4ef8-8904-bfb75c0c1f15)
 
 Configuración del servidor con IPv6.
+
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/901ae1d7-497a-41fc-a8e8-345fa568d9ab)
 
 Configuración del router con IPv6.
@@ -158,6 +162,15 @@ Configuración del router con IPv6.
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/149cc5b6-28d5-4ad1-a086-b0e060eee7bb)
 ### Dual Stack 
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/c35da074-3b85-4697-bd9b-999eb2b877c5)
+
+### 5.6 EIGRP:
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/33b0b567-d6bd-48d7-87e3-1807d253d482)
+Aquí podemos observar que, mediante el comando EIGRP ya conoce la topología.
+### 5.7 OSPF:
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/1ad1a8aa-5d5c-4156-b447-cadeffe28a86)
+ 
+### 5.8 ACCESS LIST:
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/6b5a3d59-3137-46a7-b766-9542385825e4)
 
 
 
