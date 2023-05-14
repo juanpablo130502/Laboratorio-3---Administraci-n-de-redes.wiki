@@ -78,9 +78,7 @@ Como retos podemos decir que la construcción de un red empresarial implementada
 # **_CONCLUSIÓN_**
 En el laboratorio se llegó a la conclusión de que uno de los retos fue retomar, repasar y aprender más sobre los temas vistos en comunicación de redes del semestre pasado y los temas vistos en lo que llevamos de este semestre, además nos dimos cuenta de que realizar este tipo de laboratorios nos ayuda para afianzar nuestros conocimientos y a utilizar los temas como tunneling, IPv6, protocolos dinámicos, entre otros. Por último nos enfrentamos a nuevos retos y mirar la solución de diferentes problemas que aún no se habían visto.
 
-
-# **_DESAFIO_**
-
-
-
 # **_REFERENCIAS_**
+
+1). Juan M. Lopez King, 2186 Notas de Clase Administración de Redes, Lecture 1, Jan-2023. Available: [https://unisabanaedu.sharepoint.com/r/sites/Section_37300134612186/SiteAssets/2186%20PERIODO%202023-1%20ADMINISTRACION%20DE%20REDES%20Notebookd=wf53b990c0dd740d49b14a4e13d51a5ef&csf=1&web=1&e=47W75j] [Accessed 4-Mar-2023]
+2). Juan M. Lopez King, 2186 Notas de Clase Administración de Redes, Lecture 6, Mar-2023. Available: [https://unisabanaedu.sharepoint.com/r/sites/Section_37300134612186/SiteAssets/2186%20PERIODO%202023-1%20ADMINISTRACION%20DE%20REDES%20Notebook?d=wf53b990c0dd740d49b14a4e13d51a5ef&csf=1&web=1&e=43VQwp] [Accessed 4-Mar-2023]
