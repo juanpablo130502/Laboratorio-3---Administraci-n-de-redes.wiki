@@ -53,26 +53,26 @@ la OSPFv3 fue utilizada para la intranet BOG y EIGRPv6 para la intranet MAD, de 
 
 ## **_CONFIGURACIÓN DEL MLSW_**
 
-### **1. MLSW(config)#: hostname MLSW:
+### **1. MLSW(config)#: hostname MLSW:**
 
 Aquí se  indica que el dispositivo de red se encuentra en modo de configuración y esperando a recibir una entrada del usuario. "hostname MLSW" es el comando que se introduce en la consola para cambiar el nombre del host a "MLSW".
 
-### **2.  MLSW(config)#: enable secret cisco:
+### **2.  MLSW(config)#: enable secret cisco:**
 
 Se escribe el comando "enable secret" para establecer una contraseña secreta.
 
 
-### **3. MLSW(config)#: ipv6 unicast-routing:
+### **3. MLSW(config)#: ipv6 unicast-routing:**
 
 El comando "ipv6 unicast-routing" se utiliza en dispositivos de red para habilitar el enrutamiento IPv6 y permite que el dispositivo enrute paquetes IPv6 unicast en la red. 
 
-### **4. MLSW(config)#: no ip domain-lookup:
+### **4. MLSW(config)#: no ip domain-lookup:**
 
 El comando "no ip domain-lookup" en la configuración de un dispositivo de red impide que el dispositivo intente resolver nombres de dominio no válidos o no existentes. Esto ayuda a evitar retrasos y problemas de rendimiento en la red. En cambio, el dispositivo simplemente devuelve un mensaje de error inmediato cuando se ingresa un nombre de dominio no válido.
 
-### **5. MLSW(config)#: ipv6 unicast-routing<br>
+### **5. MLSW(config)#: ipv6 unicast-routing**<br>
 
-         MLSW(config)#: vtp mode transparent
+         **MLSW(config)#: vtp mode transparent**
 
 
 "ipv6 unicast-routing" es un comando que habilita el enrutamiento unicast IPv6 en dispositivos de red Cisco, mientras que "vtp mode transparent" establece el modo VTP del dispositivo en "transparente", lo que significa que no propaga información de VTP a través de sus puertos troncales y solo acepta configuraciones de VLAN localmente.
