@@ -34,16 +34,18 @@ Ahora si hablamos en terminos de la cantidad de IPs en IPv6 publicas podemos dec
 Como podemos ver en las especificaciones de la topología para las dos intranets es necesario 3 subnets en IPv6, cada una contiene 950 host; además  para el DMZ se necesitan 6 host ya que esta conformado por 1 interfaz del router R1_BOG, la interfaz del switch DMZ y los servidores WEB Y DNS.
 
 Para las interfaces y para los servidores de los switches fue necesario asignarles direcciones de red de manera estática, logrando que la administración y el acceso sea mucho más eficaz y facil; y para la mayoria de los nodos terminales se prefirio darles un direccionamiento dinámico, ya que de esta manera se asigna IPs de manera automática y permite una administración más sencilla.
+Stateless DHCP con EUI-64 fueron las configuraciones escogidas para este laboratorio permitiendonos que sea el router quien asigne el prefijo de red y el default gateway y que sea un servidor DHCPv6 quien asigne la información restante.
+
+la OSPFv3 fue utilizada para la intranet BOG y EIGRPv6 para la intranet MAD, de esta manera para la WAN se uso OSPF y EIGRP como fue asignado en los requerimientos dados en la archivo del tercer laboratorio de administración de redes, creando un uso paralelo de varias rutas estáticas para redirigir el tráfico. El WAN IPv4 fueron necesarias solamente dos IPs ya que son enlaces punto a punto.
 
 
 
 
 # **_CONCLUSIÓN_**
 
-En conclusión se logró exitosamente completar el laboratorio, alcanzando los objetivos de diseño estructurado, subneteo y selección de protocolos como InterVLAN, enrutamiento dinámico y redistribución de protocolos. También se fortalecieron conocimientos previos y se adquirieron nuevos conceptos en migración, redistribución y enrutamiento dinámico, y se resaltó la importancia de la documentación y la toma de decisiones en la resolución de problemas. Además, se hizo hincapié en la necesidad de implementar herramientas de seguridad como IPsec VPN y gestión de dispositivos para simplificar la administración de redes. Por último, se identificaron algunos errores generados por Packet Tracer y se reiteró la relevancia de la experiencia práctica en la formación de profesionales integrales en redes.
+
 
 # **_DESAFIO_**
-1. Mientras se configuraban los servicios de red IPv6 stateless DHCPv6, SLAAC y ACL en la red empresarial, se determinó que era crucial para asegurar el correcto funcionamiento de las direcciones IP en cada red. Para acomodar una gran cantidad de hosts (hasta 950), se optó por implementar stateful DHCPv6, lo que permitió un seguimiento más eficiente de las direcciones asignadas. Sin embargo, durante la configuración, surgieron problemas relacionados con las VLANs en la red, lo que obstaculizó la obtención de información precisa de la red, como la configuración del servidor DNS o la asignación de direcciones IP de una VLAN a otra.
 
 
 
