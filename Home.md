@@ -70,7 +70,7 @@ El comando "ipv6 unicast-routing" se utiliza en dispositivos de red para habilit
 
 El comando "no ip domain-lookup" en la configuración de un dispositivo de red impide que el dispositivo intente resolver nombres de dominio no válidos o no existentes. Esto ayuda a evitar retrasos y problemas de rendimiento en la red. En cambio, el dispositivo simplemente devuelve un mensaje de error inmediato cuando se ingresa un nombre de dominio no válido.
 
-### **5. MLSW(config)#: ipv6 unicast-routing
+### **5. MLSW(config)#: ipv6 unicast-routing**<br>
 
          MLSW(config)#: vtp mode transparent
 
