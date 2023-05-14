@@ -34,7 +34,7 @@ Fue imprescindible realizar la configuración básica de todos los componentes m
 
 Se realizo la configuración de todos los elementos anteriores, con el conocimiento previo adquirido, se replicó la topología presentada por en la guía, la cual incluía dos intranets IPv6 con sus propias subredes, una zona desmilitarizada (DMZ) con dos servidores diseñados para alojar servicios de web, y una zona de amplia área de red (WAN) IPv4 a la que ambas intranets tenían acceso.
 
-# **_DISEÑO ESTRUCTURADO_**
+# **3. _DISEÑO ESTRUCTURADO_**
 
 Para la elaboración de este laboratorio tuvimos que responder a ciertas preguntas relacionadas con la red; cada una de estas preguntas nos ayudo a aclarar, entender e infirir ciertos aspectos importantes para la creación de este proyecto tales como: ¿Dónde se deben almacenar las IPs?¿Cuantos host necesita cada subnet y cuantos dispositivos pertenecen a cada una?, además tambien se necesitaba saber cuantas subnets se necesitan en la topología?.
 
@@ -50,40 +50,40 @@ Stateless DHCP con EUI-64 fueron las configuraciones escogidas para este laborat
 
 la OSPFv3 fue utilizada para la intranet BOG y EIGRPv6 para la intranet MAD, de esta manera para la WAN se uso OSPF y EIGRP como fue asignado en los requerimientos dados en la archivo del tercer laboratorio de administración de redes, creando un uso paralelo de varias rutas estáticas para redirigir el tráfico. El WAN IPv4 fueron necesarias solamente dos IPs ya que son enlaces punto a punto.
 
-## **_CONFIGURACIÓN DEL MLSW_**
+## **3.1_CONFIGURACIÓN DEL MLSW_**
 
-### **1. MLSW(config)#: hostname MLSW:**
+### **3.1.1 MLSW(config)#: hostname MLSW:**
 
 Aquí se  indica que el dispositivo de red se encuentra en modo de configuración y esperando a recibir una entrada del usuario. "hostname MLSW" es el comando que se introduce en la consola para cambiar el nombre del host a "MLSW".
 
-### **2.  MLSW(config)#: enable secret cisco:**
+### **3.1.2  MLSW(config)#: enable secret cisco:**
 
 Se escribe el comando "enable secret" para establecer una contraseña secreta.
 
 
-### **3. MLSW(config)#: ipv6 unicast-routing:**
+### **3.1.3 MLSW(config)#: ipv6 unicast-routing:**
 
 El comando "ipv6 unicast-routing" se utiliza en dispositivos de red para habilitar el enrutamiento IPv6 y permite que el dispositivo enrute paquetes IPv6 unicast en la red. 
 
-### **4. MLSW(config)#: no ip domain-lookup:**
+### **3.1.4 MLSW(config)#: no ip domain-lookup:**
 
 El comando "no ip domain-lookup" en la configuración de un dispositivo de red impide que el dispositivo intente resolver nombres de dominio no válidos o no existentes. Esto ayuda a evitar retrasos y problemas de rendimiento en la red. En cambio, el dispositivo simplemente devuelve un mensaje de error inmediato cuando se ingresa un nombre de dominio no válido.
 
-### **5. MLSW(config)#: ipv6 unicast-routing**<br>
+### **3.1.5 MLSW(config)#: ipv6 unicast-routing**<br>
 
 "ipv6 unicast-routing" es un comando que habilita el enrutamiento unicast IPv6 en dispositivos de red Cisco. 
 
-### **6. MLSW(config)#: vtp mode transparent**
+### **3.1.6 MLSW(config)#: vtp mode transparent**
 
 "vtp mode transparent" establece el modo VTP del dispositivo en "transparente", lo que significa que no propaga información de VTP a través de sus puertos troncales y solo acepta configuraciones de VLAN localmente.
 
-### 7. MLSW(config)#:line con 0
+### 3.1.7 MLSW(config)#:line con 0
                      password cisco
                      login
 
 Aquí se indica que se va a configurar la línea de consola 0 del dispositivo. "password cisco" establece la contraseña "cisco" para la línea de consola 0, lo que significa que será necesaria esta contraseña para acceder a la consola del dispositivo. "login" indica que se requerirá un nombre de usuario y una contraseña para acceder a la línea de consola.
 
-### 8.  MLSW(config)#:line vty 0 15
+### 3.1.8  MLSW(config)#:line vty 0 15
                       password cisco
                       logging synchronous
                       login
