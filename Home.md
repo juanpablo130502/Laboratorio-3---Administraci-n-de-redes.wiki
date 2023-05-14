@@ -40,7 +40,7 @@ Para las interfaces y para los servidores de los switches fue necesario asignarl
 
 # **_CONCLUSIÓN_**
 
-
+En conclusión se logró exitosamente completar el laboratorio, alcanzando los objetivos de diseño estructurado, subneteo y selección de protocolos como InterVLAN, enrutamiento dinámico y redistribución de protocolos. También se fortalecieron conocimientos previos y se adquirieron nuevos conceptos en migración, redistribución y enrutamiento dinámico, y se resaltó la importancia de la documentación y la toma de decisiones en la resolución de problemas. Además, se hizo hincapié en la necesidad de implementar herramientas de seguridad como IPsec VPN y gestión de dispositivos para simplificar la administración de redes. Por último, se identificaron algunos errores generados por Packet Tracer y se reiteró la relevancia de la experiencia práctica en la formación de profesionales integrales en redes.
 
 # **_DESAFIO_**
 
