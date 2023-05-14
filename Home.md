@@ -50,6 +50,28 @@ Stateless DHCP con EUI-64 fueron las configuraciones escogidas para este laborat
 la OSPFv3 fue utilizada para la intranet BOG y EIGRPv6 para la intranet MAD, de esta manera para la WAN se uso OSPF y EIGRP como fue asignado en los requerimientos dados en la archivo del tercer laboratorio de administración de redes, creando un uso paralelo de varias rutas estáticas para redirigir el tráfico. El WAN IPv4 fueron necesarias solamente dos IPs ya que son enlaces punto a punto.
 
 ### **_CONFIGURACIÓN DEL MLSW_**
+_1). CONFIGRACIÓN BÁSICA_
+
+
+ (INSERTAR IMAGEN)
+
+
+_2). CONFIGURACIÓN VLANS_
+
+
+ (INSERTAR IMAGEN)
+
+
+_3). CONFIGURACIÓN PUERTOS_
+
+
+ (INSERTAR IMAGEN)
+
+
+Dandonos como resultado la siguiente tabla de direccionamiento IP:
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/b7b49c81-0ff0-4b85-aa12-f006f6774cac)
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/bd543e11-1630-4fc3-8544-efaff13f0b5a)
+
 
 # **_CONCLUSIÓN_**
 
