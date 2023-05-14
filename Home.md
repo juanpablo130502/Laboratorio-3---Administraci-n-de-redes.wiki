@@ -72,9 +72,11 @@ Dandonos como resultado la siguiente tabla de direccionamiento IP:
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/b7b49c81-0ff0-4b85-aa12-f006f6774cac)
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/bd543e11-1630-4fc3-8544-efaff13f0b5a)
 
+# **_DESAFIO_**
+Como retos podemos decir que la construcción de un red empresarial implementada en IPv6 e IPv4 fue uno de los retos más grandes, ya que la creación de 4 redes las cuales 3 utilizaban IPv6 y la red que intercomunicaba 2 de las redes IPv6 es IPv4. Implementar los metodos de Dual Stack y Tunneling fue otro de los retos más grandes haciendo que sea necesario investigar por autonomia para poder aclarar las preguntas generadas mientras se realizaba el proyecto y por ultimo el reto más grande fue afianzar nuestras habilidades y corregir nuestros errores encontrados en los laboratorios pasados, ya que nuestro desempeño anteriormente fue muy bajo.
 
 # **_CONCLUSIÓN_**
-
+En el laboratorio se llegó a la conclusión de que uno de los retos fue retomar, repasar y aprender más sobre los temas vistos en comunicación de redes del semestre pasado y los temas vistos en lo que llevamos de este semestre, además nos dimos cuenta de que realizar este tipo de laboratorios nos ayuda para afianzar nuestros conocimientos y a utilizar los temas como tunneling, IPv6, protocolos dinámicos, entre otros. Por último nos enfrentamos a nuevos retos y mirar la solución de diferentes problemas que aún no se habían visto.
 
 
 # **_DESAFIO_**
