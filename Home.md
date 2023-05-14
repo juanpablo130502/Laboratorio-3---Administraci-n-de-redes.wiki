@@ -17,7 +17,6 @@ La siguiente wiki tiene el fin de mostrar el procedimiento en el laboratorio No 
 Para este laboratorio es necesario recordar los conceptos de redes LAN-WAN y routing IPv6 e IPv4, servicios de SLAAC, OSPF, EIGRP, para su funcionamiento correcto y adecuado.
 
 ##  **1.1 _TOPOLOGÍA_**
-Durante el laboratorio, se replicó la topología presentada por en la guía, la cual incluía dos intranets IPv6 con sus propias subredes, una zona desmilitarizada (DMZ) con dos servidores diseñados para alojar servicios de web, y una zona de amplia área de red (WAN) IPv4 a la que ambas intranets tenían acceso.
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78219039/8d4c4462-ffd9-4826-9f77-22a96aceec61)
 
 ## **1.2 _Configuración y verificación de la topología_**
@@ -33,7 +32,7 @@ Fue imprescindible realizar la configuración básica de todos los componentes m
 
 # **2. _PROCEDIMIENTO_**
 
-Se realizo la configuración de todos los elementos anteriores, con el conocimiento previo adquirido
+Se realizo la configuración de todos los elementos anteriores, con el conocimiento previo adquirido, se replicó la topología presentada por en la guía, la cual incluía dos intranets IPv6 con sus propias subredes, una zona desmilitarizada (DMZ) con dos servidores diseñados para alojar servicios de web, y una zona de amplia área de red (WAN) IPv4 a la que ambas intranets tenían acceso.
 
 # **_DISEÑO ESTRUCTURADO_**
 
