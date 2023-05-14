@@ -52,23 +52,11 @@ Stateless DHCP con EUI-64 fueron las configuraciones escogidas para este laborat
 la OSPFv3 fue utilizada para la intranet BOG y EIGRPv6 para la intranet MAD, de esta manera para la WAN se uso OSPF y EIGRP como fue asignado en los requerimientos dados en la archivo del tercer laboratorio de administración de redes, creando un uso paralelo de varias rutas estáticas para redirigir el tráfico. El WAN IPv4 fueron necesarias solamente dos IPs ya que son enlaces punto a punto.
 
 ### **_CONFIGURACIÓN DEL MLSW_**
-_1). CONFIGRACIÓN BÁSICA_
 
-   MLSW(config)#: hostname MLSW
+**1. MLSW(config)#: hostname MLSW:**
+Aquí se  indica que el dispositivo de red se encuentra en modo de configuración y esperando a recibir una entrada del usuario. "hostname MLSW" es el comando que se introduce en la consola para cambiar el nombre del host a "MLSW".
    
-   MLSW(config)#: ipv6 unicast-routing
-   
-   MLSW(config)#: no ip domain-lookup
-   MLSW(config)#: ipv6 unicast-routing
-   
-   MLSW(config)#: line con 0
-                  password cisco
-                  login
 
-   MLSW(config)#:line vty 0 15
-                 password cisco
-                 logging synchronous
-                 login
 
  (INSERTAR IMAGEN)
 
