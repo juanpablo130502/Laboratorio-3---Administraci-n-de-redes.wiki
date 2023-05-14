@@ -123,7 +123,12 @@ El direccionamiento IPv6 tiene un formato diferente al IPv4 y proporciona una ca
 
 # Configuración de los servidores Web y DNS: 
 
+Se configuran y se dejan activados los servicios HTTP y HTTPS.
 ![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/d4ca8090-0f79-4898-998f-7567ff794b23)
+
+Se procedió a subir la pagina web personalizada.
+![image](https://github.com/juanpablo130502/Laboratorio-3---Administraci-n-de-redes/assets/78420439/869c262e-6f51-425b-9b8e-b56c0d4e2539)
+
 
 
 # **_DESAFIO_**
